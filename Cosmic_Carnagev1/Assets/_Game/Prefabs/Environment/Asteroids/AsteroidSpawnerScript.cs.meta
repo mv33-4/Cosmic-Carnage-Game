@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 336e9de4c6a86ef43ad70d7ff93b29e0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - asteroid_prefab: {fileID: 1750162930229089972, guid: 40f88bd1a8b243042873991cee5dc52e, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
